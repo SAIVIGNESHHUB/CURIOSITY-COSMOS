@@ -1,0 +1,10 @@
+numpy>=2.0
+matplotlib
+opencv-python
+pandas
+scipy
+scikit-learn
+rasterio
+tifffile
+tqdm
+pyyaml
